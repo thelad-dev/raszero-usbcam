@@ -101,6 +101,13 @@ Umgebungsvariablen (in `raszero-cam.service`):
 
 Keine Secrets nötig — alles läuft im lokalen Netzwerk ohne Authentifizierung.
 
+## Tests
+
+```bash
+pip install pytest
+python -m pytest
+```
+
 ## License
 
 Copyright 2026 thelad-dev. Licensed under the Apache License 2.0, see [LICENSE](LICENSE).
