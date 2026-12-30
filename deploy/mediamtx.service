@@ -5,7 +5,7 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-User=ladwein
+User=pi
 Group=video
 SupplementaryGroups=video
 ExecStart=/usr/local/bin/mediamtx /etc/raszero-usbcam/mediamtx.yml
